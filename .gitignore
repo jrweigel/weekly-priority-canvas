@@ -1,0 +1,5 @@
+connector/node_modules/
+connector/.env
+*.log
+.DS_Store
+Thumbs.db

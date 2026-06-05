@@ -1,0 +1,16 @@
+{
+  "name": "weekly-priority-canvas-connector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local connector service for direct Microsoft 365 weekly suggestions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check auth.js && node --check pipeline/rank.js && node --check sources/m365.js"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.10.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2"
+  }
+}
